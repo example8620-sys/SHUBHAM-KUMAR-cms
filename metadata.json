@@ -1,0 +1,5 @@
+{
+  "name": "EduPrime CMS",
+  "description": "A full-stack capable school management system with public portal and secure admin dashboard. Features CMS for notices, results, and gallery, plus online admission forms.",
+  "requestFramePermissions": []
+}
